@@ -1,1 +1,1 @@
-FROM linuxserver/nzbget:v26.3-ls277@sha256:e9e77ee1f651ed67d1b05dac6dbbac0e07ef59d0fde0a18b82f11ca5475bcd47
+FROM linuxserver/nzbget:v26.3-ls278@sha256:481dd915f49ab3f83cc3b139d3b5f9e2464fcac0f20f82fe947263b73b0e9c97
